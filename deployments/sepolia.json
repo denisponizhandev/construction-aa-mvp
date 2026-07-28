@@ -1,0 +1,20 @@
+{
+  "chainId": 11155111,
+  "network": "sepolia",
+  "entryPoint": "0x0000000071727De22E5E9d8BAf0edAc6f37da032",
+  "deployer": "0xB9d11e7AaA0363cfd8904bE23D9CE821E82Aeeef",
+  "mockUsdc": "0x983Cf8f9C642Dd442dfB16810541fB5d2B3b24cc",
+  "deployedAt": "2026-07-28T12:02:12.564Z",
+  "txs": {
+    "releaseMilestone": "0xd3697a72f9bdc358377dbdaa1d03de0b3aa79f63dd77f229de156ea70022b62e"
+  },
+  "kycRegistry": "0x359522c93BDc327cC7239bBac84f6cFb41A8645d",
+  "escrow": "0x213003562479b5250400d1455538138E1956B013",
+  "paymaster": "0xb4A77F78Ff546Fed2FFDEcf6BC805B998EC8edF5",
+  "backendSigner": "0xc81Dd97EB102eB875ff44c89DBcac17AF3eD32d4",
+  "accountFactory": "0x202b0473494Cf4B2CA57A94045B4A4fd3AA5Aea3",
+  "milestoneId": 1,
+  "investorSmartAccount": "0xC320E12AEc4B4284E5D5C0FBE592F7E2Ee7F18D4",
+  "investorOwner": "0x8cbfC48D94aC0f2e913CE983E862c9bF9F1C49F9",
+  "accountSalt": "0"
+}
